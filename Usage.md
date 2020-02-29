@@ -39,7 +39,26 @@ Through this command, the user can blast many messages to the target at the same
 ## Whatsapp Track
 - `wplay -wt "<target_name>"`
 
-Through this command, the user can track the target person at the current time until the script is terminated.
+Through this command, the user can track the target person at the current time until the script is terminated. 
+
+**Example**
+
+`$ wplat -wt "abc" #command for tracking`
+
+Then session manager ask for selecting a option. Choose a option according to your need
+
+`? ***Session Manager***:  Continue without saving`
+
+Then it chromium-browser will be open ask to scan the QR code. Scan QR code with your whatsapp app.
+```
+Looking for: abc
+Contacts found:
+0: abc
+Enter the number of the target you wish to choose: 0 # select the number of target from the above list
+You've selected the target named by: abc
+Tracking: abc
+29/02/2020, 22:14:31 - Status: offline
+```
 
 ## Whatsapp Telegrambot
 - `wplay -wtb "<target_name>"`
