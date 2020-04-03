@@ -9,21 +9,28 @@ _**whatsapp-play**_ is having many different options for performing different ta
 |__/|__/ .___/_/\__,_/\__, /  
       /_/            /____/   
 
-usage: wplay [-h] (-wc | -wb | -wti | -wt | -wtb | -pull) NAME
+usage: wplay [-h]
+             (-wc | -wb | -wti | -wt | -wtb | -pull | -sch | -wabt | -wnews | -wmedia)
+             [TARGET]
 
-WhatApp-play
+WhatsApp-play
 
 positional arguments:
-  NAME            contact or group name
+  TARGET                contact or group name, optional , target can be
+                        selected manually except for saving chat
 
 optional arguments:
-  -h, --help      show this help message and exit
-  -wc, --wchat    chatting from command line
-  -wb, --wblast   message blast to a person
-  -wti, --wtimer  send messages from time to time
-  -wt, --wtrack   track online status of person
-  -wtb, --wtgbot  sends tracking status to telegram bot
-  -pull, --pull   save all chats
+  -h, --help            show this help message and exit
+  -wc, --wchat          chatting from command line
+  -wb, --wblast         message blast to a person
+  -wti, --wtimer        send messages from time to time
+  -wt, --wtrack         track online status of person
+  -wtb, --wtgbot        sends tracking status to telegram bot
+  -pull, --pull         save all chats, target is necessary
+  -sch, --schedule      send the message at scheduled time
+  -wabt, --wabout       Changes the about section
+  -wnews, --wnews       Get news in whatsapp group
+  -wmedia, --wgetmedia  Get profile photo of all your contacts
 ```
 
 ## Whatsapp Chat
@@ -74,3 +81,23 @@ Through this command, the user can save all the chats of all persons.
 - `wplay -wti "<target_name>"`
 
 Through this command, the user can send messages to the target person from time to time.
+
+## Whatsapp Message Schedule
+- `wplay -sch "<target_name>"`
+
+Through this command, the user can send message at a schedule time.
+
+## Whatsapp About
+- `wplay -wabt`
+
+Through this command, the user can change his/her about section by his/her choice like quotes, news, etc.
+
+## Whatsapp News
+- `wplay -wnews <group_name>`
+
+Through this command, the user can send top news in a group.
+
+## Whatsapp Media
+- `wplay -wmedia`
+
+Through this command, the software will download all the profile photos of all the contacts.
