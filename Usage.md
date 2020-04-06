@@ -10,7 +10,7 @@ _**whatsapp-play**_ is having many different options for performing different ta
       /_/            /____/   
 
 usage: wplay [-h]
-             (-wc | -wb | -wti | -wt | -wtb | -pull | -sch | -wabt | -wnews | -wmedia)
+             (-wc | -wb | -wti | -wt | -wtb | -pull | -ws | -wa | -wgn | -wgp)
              [TARGET]
 
 WhatsApp-play
@@ -21,16 +21,20 @@ positional arguments:
 
 optional arguments:
   -h, --help            show this help message and exit
-  -wc, --wchat          chatting from command line
-  -wb, --wblast         message blast to a person
-  -wti, --wtimer        send messages from time to time
-  -wt, --wtrack         track online status of person
-  -wtb, --wtgbot        sends tracking status to telegram bot
-  -pull, --pull         save all chats, target is necessary
-  -sch, --schedule      send the message at scheduled time
-  -wabt, --wabout       Changes the about section
-  -wnews, --wnews       Get news in whatsapp group
-  -wmedia, --wgetmedia  Get profile photo of all your contacts
+  -wc, --terminal-chat  chatting from command line
+  -wb, --message-blast  message blast to a person
+  -wti, --message-timer
+                        send messages from time to time
+  -wt, --online-tracker
+                        track online status of person
+  -wtb, --telegram-bot  sends tracking status to telegram bot
+  -pull, --pull         save all chats from Google Drive, target is necessary
+  -ws, --schedule-message
+                        send the message at scheduled time
+  -wa, --about-changer  Changes the about section
+  -wgn, --get-news      Get news in whatsapp group
+  -wgp, --get-profile-photos
+                        Get profile photo of all your contacts
 ```
 
 ## Whatsapp Chat
