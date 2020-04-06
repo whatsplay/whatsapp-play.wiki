@@ -87,30 +87,26 @@ Through this command, the user can save all the chats of all persons.
 Through this command, the user can send messages to the target person from time to time.
 
 ## Whatsapp Message Schedule
-- `wplay -sch "<target_name>"`
+- `wplay -ws "<target_name>"`
 
 Through this command, the user can send message at a schedule time.
 
 ## Whatsapp About
-- `wplay -wabt`
+- `wplay -wa`
 
 Through this command, the user can change his/her about section by his/her choice like quotes, news, etc.<br />
 The changeAbout script uses a news api. For fetching content from the api, you need to generate an api key from [here](https://newsapi.org/). After getting the api key you need to create a `.env` file and then place this key in `.env` file as `NEWS_API_KEY=YOUR KEY`. Now you simple need to run the script:
 
-- `python3 -m wplay --wabout`
+- `python3 -m wplay -a`
 - The script will then prompt the user to input `news's theme`. The news can be related to any **keyword**. For example - Football, Bitcoin etc. You can also specify the category of the news(eg. Business, Sports etc).
 - The script will then change your about section automatically on every latest news fetched from the api related to your input.
 
-***wnews*** is a script to get all types of news in your whatsapp group.
-
-***get_media*** is a script to download profile photos of all the contacts in your whatsapp contact list and save them in the `wplay` folder.
-
 ## Whatsapp News
-- `wplay -wnews <group_name>`
+- `wplay -wgn <group_name>`
 
 Through this command, the user can send top news in a group.
 
 ## Whatsapp Media
-- `wplay -wmedia`
+- `wplay -wgp`
 
 Through this command, the software will download all the profile photos of all the contacts.
