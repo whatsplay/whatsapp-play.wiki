@@ -10,7 +10,7 @@ _**whatsapp-play**_ is having many different options for performing different ta
       /_/            /____/   
 
 usage: wplay [-h]
-             (-wc | -wb | -wti | -wt | -wtb | -pull | -ws | -wa | -wgn | -wgp)
+             (-wc | -wms| -wb | -wti | -wt | -wtb | -pull | -ws | -wa | -wgn | -wgp)
              [TARGET]
 
 WhatsApp-play
@@ -20,21 +20,18 @@ positional arguments:
                         selected manually except for saving chat
 
 optional arguments:
-  -h, --help            show this help message and exit
-  -wc, --terminal-chat  chatting from command line
-  -wb, --message-blast  message blast to a person
-  -wti, --message-timer
-                        send messages from time to time
-  -wt, --online-tracker
-                        track online status of person
-  -wtb, --telegram-bot  sends tracking status to telegram bot
-  -pull, --pull         save all chats from Google Drive, target is necessary
-  -ws, --schedule-message
-                        send the message at scheduled time
-  -wa, --about-changer  Changes the about section
-  -wgn, --get-news      Get news in whatsapp group
-  -wgp, --get-profile-photos
-                        Get profile photo of all your contacts
+  -h, --help                   show this help message and exit
+  -wc, --terminal-chat         chatting from command line
+  -wms, --message-service      send messages from a JSON file
+  -wb, --message-blast         message blast to a person
+  -wti, --message-timer        send messages from time to time
+  -wt, --online-tracker        track online status of person
+  -wtb, --telegram-bot         sends tracking status to telegram bot
+  -pull, --pull                save all chats from Google Drive, target is necessary
+  -ws, --schedule-message      send the message at scheduled time
+  -wa, --about-changer         changes the about section
+  -wgn, --get-news             get news in whatsapp group
+  -wgp, --get-profile-photos   get profile photo of all your contacts
 ```
 
 ## Whatsapp Chat
@@ -42,6 +39,42 @@ optional arguments:
 
 Through this command, the user can directly do chatting with their command line.
 
+## Whatsapp Service
+- `wplay -wms`
+
+It's a substitute for the API, allow you to communicate your programs to wplay. You modify our file messages.json with the number and message and the service will read the JSON and send the message.
+
+The file "messages.json" is located at user/wplay/messagesJSON folder.
+
+Messages file structure:
+* uuid: uuid based on time, to make the message unique.
+* number: must be a full number with country code.
+* message: You can use [] for multi-line message or just " " for single-line message.
+```json
+{
+    "messages": [
+        {
+            "uuid": "33bf7c667f8011ea96971c3947562893",
+            "number": "5562999999999",
+            "message": "*Bold Hello World*"
+        },
+        {
+            "uuid": "46ca6d284f8058ee89354e2987862869",
+            "number": "5562888888888",
+            "message": ["Hello!!!","Multi-line"]
+        }
+    ]
+}
+```
+
+In conclusion, your program needs to attach within "messages": [] the message, append example:
+```json
+        {
+            "uuid": "33bf7c667f8011ea96971c3947562893",
+            "number": "5562999999999",
+            "message": "*Bold Hello World*"
+        }
+````
 ## Whatsapp Blast
 - `wplay -wb "<target_name>"`
 
