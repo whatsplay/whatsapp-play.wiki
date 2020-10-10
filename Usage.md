@@ -1,5 +1,5 @@
 ## Introduction
-_**whatsapp-play**_ is having many different options for performing different tasks.
+_**whatsapp-play**_ is having many different options for performing different tasks. These are:-
 
 ```
                  __           
@@ -51,6 +51,11 @@ optional arguments:
   -wd, --download-media
                         Download the media of the target's contact
 ```
+
+## General Usage Command
+`$ wplay <option> <target_name>`
+
+**NOTE:** Target name should be written exact as it is save in the contact list.
 
 ## Whatsapp Chat
 - `wplay -wc "<target_name>"`
@@ -106,7 +111,7 @@ Through this command, the user can track the target person at the current time u
 
 **Example**
 
-`$ wplat -wt "abc" #command for tracking`
+`$ wplay -wt "abc" #command for tracking`
 
 Then session manager ask for selecting a option. Choose a option according to your need
 
